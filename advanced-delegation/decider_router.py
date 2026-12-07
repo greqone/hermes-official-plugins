@@ -68,6 +68,7 @@ def _is_ollama_endpoint(url: str) -> bool:
     lower = (url or "").lower()
     return (
         ":11434" in lower
+        or ":11435" in lower
         or "127.0.0.1" in lower
         or "localhost" in lower
         or "192.168." in lower
